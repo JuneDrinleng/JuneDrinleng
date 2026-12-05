@@ -1,5 +1,5 @@
 ## Hi there 👋
-First-year doctoral student at Tsinghua University,Bachelor of Science in Chemistry📕, Tsinghua University🎓
+Third-year doctoral student at Tsinghua University,Bachelor of Science in Chemistry📕, Tsinghua University🎓
 - 🔭 I am studying the application of deep learning in single particle tracking
 - 🌱 I am studying **deep learning**, **probabilistic graphical models**, and **javascript**
 - 👯 I'm looking for time-series experts to help me
